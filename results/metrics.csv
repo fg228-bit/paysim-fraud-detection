@@ -1,0 +1,7 @@
+,Recall,Precision,F1,PR-AUC
+Bank rule ($200K),0.002,1.0,0.004,0.005
+Logistic Regression,0.825,0.364,0.505,0.688
+Random Forest,0.997,0.983,0.99,0.998
+XGBoost,0.998,0.947,0.972,0.997
+XGBoost (no balance columns),0.495,0.15,0.23,0.363
+XGBoost (future test),0.999,0.999,0.999,1.0
